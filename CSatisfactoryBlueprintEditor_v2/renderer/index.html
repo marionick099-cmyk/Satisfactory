@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Blueprint Editor</title>
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            display: flex;
+            font-family: Arial;
+        }
+
+        #viewport {
+            width: 70%;
+            height: 100vh;
+            background: #1e1e1e;
+        }
+
+        #sidebar {
+            width: 30%;
+            height: 100vh;
+            background: #111;
+            color: white;
+            padding: 10px;
+            box-sizing: border-box;
+            overflow-y: auto;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        #objectList div {
+            padding: 6px;
+            margin: 4px 0;
+            background: #222;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="viewport"></div>
+
+    <div id="sidebar">
+
+        <button id="loadBlueprint">Load Blueprint</button>
+        <button id="saveBlueprint">Save Blueprint</button>
+
+        <hr>
+
+        <div id="objectList"></div>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+</body>
+</html>
